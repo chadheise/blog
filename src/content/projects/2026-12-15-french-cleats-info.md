@@ -1,7 +1,7 @@
 ---
 title: French Cleats Info
 date: 2026-12-15
-tags: software, woodworking, featured
+tags: software, woodworking
 image: /assets/img/2026-12-15-french-cleats-info/french-cleats-info-icon.svg
 ---
 
